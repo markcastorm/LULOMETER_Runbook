@@ -1,0 +1,14 @@
+{
+  "name": "lulometro-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for Lulômetro polling data from oantagonista.com.br",
+  "main": "lulometro-scraper.js",
+  "scripts": {
+    "scrape": "node lulometro-scraper.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "keywords": ["lulometro", "scraper", "polling", "brazil"],
+  "license": "MIT"
+}

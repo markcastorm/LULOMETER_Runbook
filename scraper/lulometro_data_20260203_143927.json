@@ -1,0 +1,71 @@
+{
+  "extracted_at": "2026-02-03T14:39:27.978381",
+  "source": "oantagonista.com.br",
+  "data": {
+    "datasets": [
+      {
+        "backgroundColor": "transparent",
+        "borderColor": "#e33e3e",
+        "data": [
+          38,
+          38,
+          38,
+          39,
+          39,
+          39,
+          40,
+          40,
+          41,
+          40
+        ],
+        "label": "Ruim / Péssimo (40%)"
+      },
+      {
+        "backgroundColor": "transparent",
+        "borderColor": "#c0c0c0",
+        "data": [
+          27,
+          27,
+          28,
+          27,
+          28,
+          28,
+          27,
+          28,
+          27,
+          26
+        ],
+        "label": "Regular (26%)"
+      },
+      {
+        "backgroundColor": "transparent",
+        "borderColor": "#00a862",
+        "data": [
+          33,
+          33,
+          32,
+          31,
+          30,
+          30,
+          31,
+          31,
+          31,
+          32
+        ],
+        "label": "Ótimo / Bom (32%)"
+      }
+    ],
+    "labels": [
+      "20•Jan",
+      "21•Jan",
+      "22•Jan",
+      "23•Jan",
+      "26•Jan",
+      "27•Jan",
+      "28•Jan",
+      "29•Jan",
+      "30•Jan",
+      "02•Fev"
+    ]
+  }
+}

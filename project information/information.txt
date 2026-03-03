@@ -1,0 +1,17 @@
+i believe its a new dawn new begining its a new run book  howp you have gon through the previous code see how good it its and its architecture 
+(C:\Users\Mark Castro\Documents\CHEF_NOVARTIS) analyze the scripts weel we go na use the architecture  for this runbook we are gona have a master xls too like the mndmr project 
+
+
+now weare getting started on a new runnbook(D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\project information\LULOMETER_Runbook.docx.pdf)
+here is the manual data(D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\project information\LULOMETER_DATA_20260203.xlsx)
+here is a csv format of it (D:\Projects\SIMBA-RUNBOOKS\Taiwan_Daily_Margin\project_information\TDM_DATA_20241119 - DATA.csv)
+HERE IS THE MANUALY SCRAPED DATA REPORT and 
+Meta(D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\project information\LULOMETER_META_20260203.xlsx)
+analyze them first before we started so our code will be similar to the other one
+thistime we will  have the config.py  add the necessary collumns mapinng since the sub headers and headers in the manual data will be exactly the way they are to every output and in the exact arrangemen 
+(D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\project information\LULOMETER_DATA_20260203.xlsx)
+
+this sis the for mat i need the output    the parser will parse the values from the scrapper  the file generarow will generate the files  data meta and zip in the output folder with time stamped subfolders for everyrun and a latest subfolder that will always hold the latest files  
+
+
+now lets get to work 

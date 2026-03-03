@@ -1,0 +1,70 @@
+[2026-02-03 15:32:04] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:04] [INFO] [LULOMETER] LULOMETER PIPELINE - Logger Initialized
+[2026-02-03 15:32:04] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:04] [INFO] [LULOMETER] Run timestamp: 20260203_153204
+[2026-02-03 15:32:04] [INFO] [LULOMETER] Log file: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\logs\20260203_153204\lulometer_20260203_153204.log
+[2026-02-03 15:32:04] [DEBUG] [LULOMETER] Debug mode: True
+[2026-02-03 15:32:07] [INFO] [LULOMETER] STEP 1: Scraping chart data...
+[2026-02-03 15:32:07] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:07] [INFO] [LULOMETER] STARTING LULOMETER SCRAPER
+[2026-02-03 15:32:07] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:07] [INFO] [LULOMETER] Setting up Chrome WebDriver...
+[2026-02-03 15:32:07] [DEBUG] [LULOMETER] Checking Windows Registry for Chrome version...
+[2026-02-03 15:32:07] [INFO] [LULOMETER] Found Chrome version: 144.0.7559.110 (major: 144)
+[2026-02-03 15:32:07] [DEBUG] [LULOMETER] Using Chrome version 144 for driver initialization
+[2026-02-03 15:32:13] [INFO] [LULOMETER] WebDriver initialized successfully
+[2026-02-03 15:32:13] [INFO] [LULOMETER] Navigating to https://oantagonista.com.br/...
+[2026-02-03 15:32:25] [INFO] [LULOMETER] Page loaded successfully
+[2026-02-03 15:32:25] [INFO] [LULOMETER] Looking for Lulometro canvas...
+[2026-02-03 15:32:25] [INFO] [LULOMETER] Found Lulometro canvas element
+[2026-02-03 15:32:25] [INFO] [LULOMETER] Extracting chart data...
+[2026-02-03 15:32:28] [INFO] [LULOMETER] Successfully extracted 3 datasets
+[2026-02-03 15:32:28] [INFO] [LULOMETER] Data points: 10 dates
+[2026-02-03 15:32:28] [INFO] [LULOMETER] Raw data saved to: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\scraper\lulometro_raw_20260203_153204.json
+[2026-02-03 15:32:28] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:28] [INFO] [LULOMETER] SCRAPING COMPLETED SUCCESSFULLY
+[2026-02-03 15:32:28] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Browser closed
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Scraped 3 datasets with 10 data points each
+[2026-02-03 15:32:29] [INFO] [LULOMETER] STEP 2: Parsing scraped data...
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] STARTING DATA PARSING
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Parsing 10 date labels and 3 datasets
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Successfully parsed 10 dates
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Matching dataset: label='Ruim / Péssimo (40%)', borderColor='#e33e3e'
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Matched by keyword 'Ruim' to LULOMETER.RUIMPESSIMO.B
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Matching dataset: label='Regular (26%)', borderColor='#c0c0c0'
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Matched by keyword 'Regular' to LULOMETER.REGULAR.B
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Matching dataset: label='Ótimo / Bom (32%)', borderColor='#00a862'
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Matched by keyword 'Ótimo' to LULOMETER.OTIMOBOM.B
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Matched 3 datasets to columns
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Parsed 10 records
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Date range: 2026-01-20 to 2026-02-02
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] PARSING COMPLETED
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Parsed 10 records
+[2026-02-03 15:32:29] [INFO] [LULOMETER] STEP 3: Generating output files...
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] STARTING FILE GENERATION
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Output directory: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\20260203_153204
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Creating DATA file: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\20260203_153204\LULOMETER_DATA_20260203_153204.xls
+[2026-02-03 15:32:29] [INFO] [LULOMETER] DATA file created with 10 data rows
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Creating META file: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\20260203_153204\LULOMETER_META_20260203_153204.xls
+[2026-02-03 15:32:29] [INFO] [LULOMETER] META file created with 3 metric definitions
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Creating ZIP file: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\20260203_153204\LULOMETER_20260203_153204.zip
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ZIP file created successfully
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Copying files to 'latest' folder...
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Copied to latest: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\latest\LULOMETER_DATA_latest.xls
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Copied to latest: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\latest\LULOMETER_META_latest.xls
+[2026-02-03 15:32:29] [DEBUG] [LULOMETER] Copied to latest: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\latest\LULOMETER_latest.zip
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] FILE GENERATION COMPLETED
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ============================================================
+[2026-02-03 15:32:29] [INFO] [LULOMETER] DATA file: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\20260203_153204\LULOMETER_DATA_20260203_153204.xls
+[2026-02-03 15:32:29] [INFO] [LULOMETER] META file: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\20260203_153204\LULOMETER_META_20260203_153204.xls
+[2026-02-03 15:32:29] [INFO] [LULOMETER] ZIP file: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\20260203_153204\LULOMETER_20260203_153204.zip
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Latest folder: D:\Projects\SIMBA-RUNBOOKS\LULOMETER_Runbook\output\latest
+[2026-02-03 15:32:29] [INFO] [LULOMETER] Pipeline completed successfully
